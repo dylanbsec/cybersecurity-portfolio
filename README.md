@@ -136,8 +136,8 @@ This section covers:
 All workplace troubleshooting entries are anonymised to protect organisational confidentiality.
 
 **Learning Logs:**
-- [IT Support Learning Log](./IT-Support/IT-Support-Learning-Log.md)
-- [Troubleshooting Log](./IT-Support/Troubleshooting-Log.md)
+- [IT Support Learning Log](./IT%20Support/IT-Support-Learning-Log.md)
+- [Troubleshooting Log](./IT%20Support/Troubleshooting-Log.md)
 
 ---
 
@@ -219,7 +219,7 @@ Each learning log contains dated entries documenting what I studied, the practic
 | 🔐 Web Security | **[PortSwigger Learning Log](./PortSwigger/PortSwigger-Learning-Log.md)** |
 | 💻 Ethical Hacking | **[Hacking Learning Log](./Hacking/Hacking-Learning-Log.md)** |
 | 📜 Certifications | **[Certifications](./Certifications)** |
-| 🎧 IT Support | [Learning Log](./IT-Support/IT-Support-Learning-Log.md) · [Troubleshooting Log](./IT-Support/Troubleshooting-Log.md) |
+| 🎧 IT Support | [Learning Log](./IT%20Support/IT-Support-Learning-Log.md) · [Troubleshooting Log](./IT%20Support/Troubleshooting-Log.md) |
 ---
 
 ## ⚠️ Ethical Use
