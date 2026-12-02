@@ -47,3 +47,48 @@ I also recognised the importance of distinguishing between a successful resoluti
 - Consider driver compatibility and updates when troubleshooting peripheral connections.
 - A full shutdown can help resolve temporary device or driver issues.
 - Document both the resolution and any uncertainty surrounding the root cause.
+
+---
+
+## Entry 002 - Windows Battery & Power Management Troubleshooting
+
+
+**Date:** 18 November 2026
+
+**Category:** Windows / Power Management / System Performance
+
+**Status:** Resolved
+
+### Issue
+
+Investigated excessive laptop battery drain to determine whether battery degradation, background processes or power management issues were contributing factors.
+
+### Diagnostic Commands
+powercfg /batteryreport - Assesses battery health, capacity and usage history.
+powercfg /sleepstudy - Analyses Modern Standby behaviour and power consumption.
+powercfg /energy - Identifies energy efficiency and power management issues.
+powercfg /energy /duration 120 - Performs an extended energy analysis.
+powercfg /requests - Identifies processes preventing automatic sleep or display power-off.
+powercfg /lastwake - Identifies the most recent system wake event.
+powercfg.cpl - Opens Windows Power Options.
+
+### Troubleshooting Steps
+
+1. Assessed battery health by comparing design capacity against full charge capacity.
+2. Investigated historical battery usage, standby behaviour and power requests.
+3. Reviewed power management settings and background process utilisation.
+4. Installed outstanding Windows and driver updates.
+5. Repeated energy diagnostics to assess improvements.
+   
+### Reflection
+
+This investigation developed my understanding of Windows power management and the diagnostic capabilities of powercfg.
+
+I learned that excessive battery drain does not necessarily indicate a defective battery, and that background processes, drivers and standby behaviour can contribute to power consumption.
+
+It also reinforced the importance of interpreting diagnostic warnings within context, rather than treating every reported issue as a fault. Repeating diagnostics after implementing changes allowed me to assess their effectiveness without assuming the underlying issue had been resolved.
+
+### Key Takeaways
+- Battery health and battery consumption are separate considerations.
+- Screen-off and sleep are different power states.
+- Essential system processes can contribute to excessive power consumption.
