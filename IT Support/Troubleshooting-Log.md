@@ -64,13 +64,13 @@ I also recognised the importance of distinguishing between a successful resoluti
 Investigated excessive laptop battery drain to determine whether battery degradation, background processes or power management issues were contributing factors.
 
 ### Diagnostic Commands
-powercfg /batteryreport - Assesses battery health, capacity and usage history.
-powercfg /sleepstudy - Analyses Modern Standby behaviour and power consumption.
-powercfg /energy - Identifies energy efficiency and power management issues.
-powercfg /energy /duration 120 - Performs an extended energy analysis.
-powercfg /requests - Identifies processes preventing automatic sleep or display power-off.
-powercfg /lastwake - Identifies the most recent system wake event.
-powercfg.cpl - Opens Windows Power Options.
+- powercfg /batteryreport - Assesses battery health, capacity and usage history.
+- powercfg /sleepstudy - Analyses Modern Standby behaviour and power consumption.
+- powercfg /energy - Identifies energy efficiency and power management issues.
+- powercfg /energy /duration 120 - Performs an extended energy analysis.
+- powercfg /requests - Identifies processes preventing automatic sleep or display power-off.
+- powercfg /lastwake - Identifies the most recent system wake event.
+- powercfg.cpl - Opens Windows Power Options.
 
 ### Troubleshooting Steps
 
