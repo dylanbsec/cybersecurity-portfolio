@@ -312,7 +312,7 @@ For that reason, I consider this one of the more important Windows fundamentals 
 
 ---
 
-## Entry 003 - Remote Support & Windows Process Management
+## Entry 006 - Remote Support & Windows Process Management
 
 **Date:** 8 December 2026
 
