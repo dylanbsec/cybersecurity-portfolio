@@ -92,3 +92,49 @@ It also reinforced the importance of interpreting diagnostic warnings within con
 - Battery health and battery consumption are separate considerations.
 - Screen-off and sleep are different power states.
 - Essential system processes can contribute to excessive power consumption.
+
+---
+
+## Entry 003 - Windows Wi-Fi Driver Troubleshooting
+
+**Date:** 7 December 2026
+
+**Category:** Windows / Networking / Device Drivers
+
+**Status:** Resolved
+
+### Issue
+Investigated a Windows computer that suddenly stopped detecting wireless networks following a shutdown and subsequent boot, despite the wireless adapter being recognised by the operating system.
+
+### Diagnostic Commands & Tools
+- `ipconfig /all` - Examines network adapter configuration.
+- `netsh wlan show interfaces` - Displays wireless interface and radio status.
+- `netsh wlan show networks` - Checks for available wireless networks.
+- `netsh wlan show drivers` - Displays wireless driver information.
+- `ncpa.cpl` - Opens Network Connections.
+- `services.msc` - Used to investigate and restart WLAN AutoConfig.
+- `devmgmt.msc` - Opens Device Manager to inspect hardware and drivers.
+- `msinfo32` - Displays system and hardware information.
+
+### Resolution
+
+Identified a recent manufacturer update that appeared to have introduced a driver compatibility issue. Rolling back the update successfully restored wireless network discovery and connectivity.
+
+### Reflection
+
+This investigation strengthened my understanding of wireless network troubleshooting and the relationship between hardware, drivers and the operating system.
+
+I learned that successful hardware detection does not necessarily indicate full device functionality, and that even the latest drivers can introduce compatibility issues.
+
+The experience also reinforced the importance of investigating recent system changes when diagnosing sudden technical failures.
+
+### Key Takeaways
+- Driver updates can introduce regressions.
+- Hardware recognition does not guarantee functionality.
+- Driver rollback is a valuable troubleshooting technique.
+- Wireless network discovery occurs before DHCP and DNS become relevant.
+
+### Next Steps
+- Explore Windows Reliability Monitor (`perfmon /rel`).
+- Investigate driver and hardware errors using Event Viewer.
+- Develop a deeper understanding of driver, firmware and hardware interactions.
