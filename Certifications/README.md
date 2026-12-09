@@ -7,6 +7,7 @@ This folder contains certificates and badges earned throughout my cybersecurity 
 - Introduction to Cybersecurity | Cisco Networking Academy | 2025
 - Principles of Cyber Security | NCFE | 2025 |
 - Understanding Coding | NCFE | 2025 |
+- IT Customer Support Basics | Cisco Network Academy | 2026
 
 ## Planned Certifications
 - CompTIA A+
