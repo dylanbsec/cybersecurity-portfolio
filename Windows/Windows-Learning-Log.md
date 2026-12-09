@@ -309,3 +309,42 @@ For that reason, I consider this one of the more important Windows fundamentals 
 - Learn common registry locations used for Windows startup and services.
 - Gain more experience using PowerShell to read and modify registry values.
 - Explore how the registry is used during troubleshooting and security investigations.
+
+---
+
+## Entry 003 - Remote Support & Windows Process Management
+
+**Date:** 8 December 2026
+
+**Focus:** Practical experience with Windows Quick Assist and command-line process management.
+
+### Topics Covered
+- Windows Quick Assist.
+- Remote access and technical support.
+- Command-line process management.
+- Identifying and terminating running processes.
+- Remote application troubleshooting.
+  
+### Commands Practised
+- `tasklist` - Displays a list of currently running processes.
+- `taskkill /IM <process.exe>` - Terminates a process using its image name.
+- `taskkill /F /IM <process.exe>` - Forcibly terminates a process using its image name.
+  
+### Practical Experience
+
+Used Windows Quick Assist for the first time to remotely connect to another user's computer and investigate an issue with a game.
+
+Used Command Prompt to identify running processes and forcibly terminate applications using `tasklist` and `taskkill`.
+
+### Reflection
+This session provided my first practical experience using Windows Quick Assist to deliver remote technical support.
+
+It allowed me to apply knowledge from Cisco's IT Customer Support Basics course, particularly the remote access support concepts covered in Module 2.
+
+I also developed my understanding of Windows process management through Command Prompt, providing an alternative to using Task Manager when troubleshooting applications.
+
+### Next Steps
+- Develop further experience with remote support tools.
+- Explore process management using PowerShell.
+- Learn how to identify and terminate processes using Process IDs (PIDs).
+- Continue developing command-line troubleshooting skills.
